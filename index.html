@@ -1,15 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha Lista de Músicas</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista de Músicas</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="lista-de-musicas">
-        <!-- Os cards de música serão inseridos aqui pelo JavaScript -->
-    </div>
-    <script src="app.js"></script>
+  <header>
+    <h1>Minha Lista de Músicas</h1>
+    <p class="sub">Feito com Copilot — Semana 1</p>
+  </header>
+
+  <!-- Informação do player (título/estado) -->
+  <div id="player-info" aria-live="polite"></div>
+
+  <main>
+    <section id="lista-de-musicas" aria-label="Lista de músicas">
+      <!-- Os cards de música serão inseridos aqui pelo JavaScript -->
+    </section>
+  </main>
+
+  <script src="app.js"></script>
 </body>
 </html>
