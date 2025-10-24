@@ -1,0 +1,70 @@
+/* Estilo básico para o corpo da página */
+body {
+    background-color: #121212;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/*
+ * EXPLICAÇÃO IMPORTANTE DO DISPLAY: FLEX
+ * 
+ * O display: flex é uma propriedade CSS moderna que transforma um elemento em um 
+ * "container flexível". É como se você criasse uma caixa mágica que organiza 
+ * automaticamente tudo que está dentro dela.
+ * 
+ * No nosso caso, quando aplicamos display: flex no #lista-de-musicas:
+ * 1. Os cards de música se organizam lado a lado (como em uma linha)
+ * 2. Com flex-wrap: wrap, quando não cabe mais cards na linha, eles pulam para a próxima
+ * 3. justify-content: center faz com que os cards fiquem centralizados na tela
+ * 4. gap: 20px cria um espaçamento uniforme entre os cards
+ * 
+ * Sem o display: flex, os cards ficariam um embaixo do outro, pois div é um 
+ * elemento de bloco por padrão. O flex nos dá esse controle mais avançado do layout.
+ */
+#lista-de-musicas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* 
+ * Explicação do flex-wrap: wrap
+ * Esta propriedade permite que os elementos flex quebrem para a próxima linha
+ * quando não houver espaço suficiente na linha atual, criando um layout
+ * responsivo que se adapta ao tamanho da tela.
+ */
+
+/* Estilo para os cards de música */
+.musica-card {
+    background-color: #282828;
+    border-radius: 8px;
+    padding: 15px;
+    width: 200px;
+    transition: transform 0.2s;
+}
+
+.musica-card:hover {
+    transform: scale(1.05);
+}
+
+/* Estilo para as imagens dentro dos cards */
+.musica-card img {
+    width: 100%;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.musica-card h3 {
+    margin: 10px 0 5px 0;
+    font-size: 16px;
+}
+
+.musica-card p {
+    margin: 0;
+    color: #B3B3B3;
+    font-size: 14px;
+}
