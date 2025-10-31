@@ -3,23 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Minha Lista de Músicas</title>
+  <title>TuranoMusic</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
-  <header>
-    <h1>Minha Lista de Músicas</h1>
-    <p class="sub">Feito com Copilot — Semana 1</p>
-  </header>
+  <div class="container">
+    <nav class="sidebar">
+      <div class="logo">
+        <h1>TuranoMusic</h1>
+      </div>
+      <ul class="nav-links">
+        <li class="active">
+          <i class="fas fa-home"></i>
+          <span>Início</span>
+        </li>
+        <li>
+          <i class="fas fa-search"></i>
+          <span>Buscar</span>
+        </li>
+        <li>
+          <i class="fas fa-layer-group"></i>
+          <span>Sua Biblioteca</span>
+        </li>
+      </ul>
+      <div class="playlist-section">
+        <h2>Playlists</h2>
+        <ul class="playlists">
+          <li>
+            <i class="fas fa-plus-square"></i>
+            <span>Criar Playlist</span>
+          </li>
+          <li>
+            <i class="fas fa-heart"></i>
+            <span>Músicas Curtidas</span>
+          </li>
+        </ul>
+      </div>
+    </nav>
 
-  <!-- Informação do player (título/estado) -->
-  <div id="player-info" aria-live="polite"></div>
+    <main class="content">
+      <header class="top-bar">
+        <div class="user-controls">
+          <div class="navigation-buttons">
+            <button class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+            <button class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </header>
 
-  <main>
-    <section id="lista-de-musicas" aria-label="Lista de músicas">
-      <!-- Os cards de música serão inseridos aqui pelo JavaScript -->
-    </section>
-  </main>
+      <!-- Informação do player (título/estado) -->
+      <div id="player-info" aria-live="polite"></div>
+
+      <section id="lista-de-musicas" aria-label="Lista de músicas">
+        <!-- Os cards de música serão inseridos aqui pelo JavaScript -->
+      </section>
+    </main>
+  </div>
 
   <script src="app.js"></script>
 </body>
