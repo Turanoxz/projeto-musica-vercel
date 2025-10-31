@@ -3,37 +3,37 @@ const musicas = [
     {
         titulo: "Monster",
         artista: "Skillet",
-        capaUrl: "#",
+        capaUrl: "https://i.scdn.co/image/ab67616d0000b27389f8d16ffe15fccfa0a7e31d",
         audioUrl: "#"
     },
     {
         titulo: "Animal I Have Become",
         artista: "Three Days Grace",
-        capaUrl: "#",
+        capaUrl: "https://i.scdn.co/image/ab67616d0000b273fa4c18fdbd1bf1a39b7b794f",
         audioUrl: "#"
     },
     {
         titulo: "In The End",
         artista: "Linkin Park",
-        capaUrl: "#",
-        audioUrl: "#"
+        capaUrl: "https://cdn-images.dzcdn.net/images/cover/033a271b5ec10842c287827c39244fb5/1900x1900-000000-80-0-0.jpg",
+        audioUrl: "https://www.youtube.com/watch?v=eVTXPUF4Oz4&list=RDijfyDW5Uj-E&index=2"
     },
     {
         titulo: "Numb",
         artista: "Linkin Park",
-        capaUrl: "#",
+        capaUrl: "https://upload.wikimedia.org/wikipedia/pt/b/b9/Linkin_Park_-_Numb_CD_cover.jpg",
         audioUrl: "#"
     },
     {
         titulo: "Breaking The Habit",
         artista: "Linkin Park",
-        capaUrl: "#",
+        capaUrl: "https://upload.wikimedia.org/wikipedia/pt/e/ec/Linkin_park_breaking_the_habit.png",
         audioUrl: "#"
     },
     {
         titulo: "Smells Like Teen Spirit",
         artista: "Nirvana",
-        capaUrl: "#",
+        capaUrl: "https://i1.sndcdn.com/artworks-2fReKzWR7mCHC8Ff-zFCnsw-t1080x1080.jpg",
         audioUrl: "#"
     }
 ];
